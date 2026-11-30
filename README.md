@@ -1,4 +1,4 @@
-# CFD-Codes
+# cfd-finite-difference-schemes
 
 Python implementations of classic CFD and numerical-PDE schemes: iterative solvers for the 2D Laplace/heat equation, explicit heat conduction, Burgers' equation, the Sod shock tube, Taylor-Green vortex decay, a lattice Boltzmann channel flow, and lid-driven cavity flow.
 
