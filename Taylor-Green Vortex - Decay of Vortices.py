@@ -10,8 +10,8 @@ dt = 0.001
 nt = 500
 
 # Grid
-x = np.linspace(0, lx, nx)
-y = np.linspace(0, ly, ny)
+x = np.linspace(0, lx, nx, endpoint=False)
+y = np.linspace(0, ly, ny, endpoint=False)
 X, Y = np.meshgrid(x, y)
 
 # Initial conditions
