@@ -33,4 +33,8 @@ python "Burgers Equation.py"
 
 ## Author
 
-Punya Malaiya Jain, IIT Madras · https://punyajain.vercel.app
+Punya Malaiya Jain, IIT Madras · https://punya-personal-site.vercel.app
+
+## License
+
+MIT License, see [`LICENSE`](LICENSE). © 2026 Punya Malaiya Jain.
